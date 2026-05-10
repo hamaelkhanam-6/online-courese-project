@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+    <link rel="stylesheet" href="registration.css">
+</head>
+
+<body>
+    <header>
+        <br>
+        <h1>Online Course Platform</h1>
+        
+        <nav>
+         <a href="/index.html">Home</a>
+         <a href="/fee_section.html">Fee Section</a>
+         <a href="/Course_outline.html">Course Outline</a>
+         <a href="#">Registration</a>
+          <a href="/Contact_us.html">Contact Us</a>
+      </nav>
+
+    </header>
+
+    <br>
+
+    <main>
+        <section>
+            
+    <h2>Registration Form</h2>
+
+     <form action="">
+
+      <p>
+         Name: * <input type="text" name="Name" id="" placeholder="Enter Your Name" required>
+      </p>
+      <fieldset>
+        <legend><Strong>Gender * </Strong></legend>
+        <label for="male">
+         <input type="radio" name="gender" id="male" required>Male
+      </label>
+      <label for="female">
+         <input type="radio" name="gender" id="female" required>Female
+      </label>
+      </fieldset>
+      <p>
+         Email: * <input type="email" name="Email" id="" placeholder="Enter Your Email" required>
+      </p>
+      <p>
+         Phone Number: * <input type="tel" name="phone" id="" placeholder="Enter Your Phone Number" required>
+      </p>
+      <p>
+         Course Selection: * <select name="courses" required>
+            <option value="" Disabled Selected>Choose Course</option>
+            <option value="Video_Editing">Video Editing</option>
+            <option value="Graphic_designing">Graphic Designing</option>
+             <option value="Freelancing">Freelancing</option> 
+             <option value="3d-Animation">3d Animation</option>
+         </select>
+      </p>
+      <div>
+      <fieldset>
+        <legend><strong>Preference: *</strong></legend>
+      <label for="Online">
+         <input type="radio" name="preference" id="Online" required>Online
+      </label>
+      <label for="Physical">
+         <input type="radio" name="preference" id="Physical" required>Physical
+      </label>
+      </fieldset>
+      </div>
+      <div>
+      <fieldset>
+        <legend> <strong>Skills: </strong></legend>
+        
+         <label for="vide_editiing">
+            <input type="checkbox" name="skills" id="video_editing">Video Editing
+         </label>
+        
+         <label for="photoshop">
+            <input type="checkbox" name="skills" id="photoshop">Adobe Photoshop
+         </label>
+         
+         <label for="illustrator">
+            <input type="checkbox" name="skills" id="illustrator">Adobe Illustrator
+         </label>
+         
+         <label for="after_effect">
+            <input type="checkbox" name="skills" id="after_effect">Adobe After Effects
+         </label>
+         
+         <label for="marketing">
+            <input type="checkbox" name="skills" id="marketing">Digital Marketing
+         </label>
+         
+         <label for="Animation">
+            <input type="checkbox" name="skills" id="Animation">3D Animation
+         </label>
+      </fieldset>
+      </div>
+      <p>
+         Message: <textarea name="message" id="" rows="5" cols="6"></textarea>
+      </p>
+      <p>
+         File Upload: * <input type="file" name="file" id="" required>
+      </p>
+      <p>
+        Password: * <input type="password" name="password" id="" required>
+      </p>
+      <input type="submit" value="Submit">
+      <input type="reset" value="Reset">
+     </form>
+     </section>
+     </main>
+     
+     <footer>
+      <p>Email: info@yourwebsite.com</p>
+      <p>Phone: +92-000000000</p>
+     </footer>
+    
+</body>
+</html>
